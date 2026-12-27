@@ -1,0 +1,1 @@
+const start=async n=>{ g.saved.night=n; g.saved.calm=5; g.saved.worse=0; if(g.mode==='title'){ g.begin(false); await new Promise(r=>setTimeout(r,2500)) } else { g.game.begin(n); g.director.start() } }; window.start=start;

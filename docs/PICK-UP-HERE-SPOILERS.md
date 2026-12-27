@@ -1,0 +1,26 @@
+# Pick up here (spoilers)
+
+All ten nights, both endings and both later title screens are built. Branch `build-the-game`. Nothing is on GitHub.
+
+Read first: `docs/superpowers/specs/*-SPOILERS.md` (what happens each night, and the rules that never bend) and `docs/superpowers/plans/*-SPOILERS-ledger.md` (every decision, on the `Ruling:` lines).
+
+## Commands
+- Play: `npm start`, or `node test/serve.mjs` and open the address. `?test` exposes `window.__game` and stops the clock.
+- Tests: `npm test`, then `node test/play.mjs`, which plays every night in a real browser. Add words to run only the checks whose names contain them. The longest one, "one sitting", plays the whole game without a reload and takes a few minutes.
+- Private page: `node tools/publish.mjs`, then publish everything in `build/`. `ROOT=$PWD/build` tests the packed copy.
+- Screenshots and sound recordings of the running game: `tools/dev/shoot.mjs`, `tools/dev/record.mjs`.
+
+## Making the assets again
+You need Python 3.13 and `tools/requirements.txt`. W is any scratch folder.
+- Pictures: `python tools/paint.py W/tex`
+- House: `python tools/bake.py W/tex W mesh`, then `light NAMES`, then `pack`. Each lamp takes 2 to 5 minutes and there are 16 maps. `pack` only keeps lamps whose `lm_*.npy` is in W, so a fresh machine must bake all of them. Any change to the geometry means baking every lamp again.
+- People: `python tools/people.py CACHE` (downloads MakeHuman's base mesh into CACHE).
+- Sounds: `python tools/voices.py`, `python tools/foley.py`.
+
+## Where to change things
+- The words: `js/lines.js`, then record them again with `voices.py`.
+- What counts as right or wrong: `js/nights.js`, with `test/nights.test.js`.
+- What happens and when: `js/director.js` (nights 1 to 3 and everything shared), `js/scenes.js` (4 to 10, morning, endings).
+
+## Not tested
+Real graphics cards, real phones, and the balance of the sound in the game by human ears.

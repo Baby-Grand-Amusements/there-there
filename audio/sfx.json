@@ -1,0 +1,488 @@
+{
+ "bare0": {
+  "t": 0.67,
+  "from": [
+   "bare1"
+  ]
+ },
+ "bare1": {
+  "t": 0.78,
+  "from": [
+   "bare1"
+  ]
+ },
+ "bare2": {
+  "t": 0.68,
+  "from": [
+   "bare1"
+  ]
+ },
+ "bare3": {
+  "t": 0.59,
+  "from": [
+   "bare1"
+  ]
+ },
+ "bare4": {
+  "t": 0.78,
+  "from": [
+   "bare1"
+  ]
+ },
+ "bare5": {
+  "t": 0.64,
+  "from": [
+   "bare1"
+  ]
+ },
+ "bare6": {
+  "t": 0.65,
+  "from": [
+   "bare2"
+  ]
+ },
+ "bare7": {
+  "t": 0.65,
+  "from": [
+   "bare2"
+  ]
+ },
+ "bare8": {
+  "t": 0.65,
+  "from": [
+   "bare2"
+  ]
+ },
+ "bare9": {
+  "t": 0.57,
+  "from": [
+   "bare2"
+  ]
+ },
+ "shoe0": {
+  "t": 0.7,
+  "from": [
+   "shoes"
+  ]
+ },
+ "shoe1": {
+  "t": 0.81,
+  "from": [
+   "shoes"
+  ]
+ },
+ "shoe2": {
+  "t": 0.54,
+  "from": [
+   "shoes"
+  ]
+ },
+ "shoe3": {
+  "t": 0.69,
+  "from": [
+   "shoes"
+  ]
+ },
+ "shoe4": {
+  "t": 0.67,
+  "from": [
+   "shoes"
+  ]
+ },
+ "shoe5": {
+  "t": 0.67,
+  "from": [
+   "shoes"
+  ]
+ },
+ "shoe6": {
+  "t": 0.59,
+  "from": [
+   "shoes"
+  ]
+ },
+ "tick0": {
+  "t": 0.32,
+  "from": [
+   "clock"
+  ]
+ },
+ "tick1": {
+  "t": 0.32,
+  "from": [
+   "clock"
+  ]
+ },
+ "tick2": {
+  "t": 0.32,
+  "from": [
+   "clock"
+  ]
+ },
+ "tick3": {
+  "t": 0.32,
+  "from": [
+   "clock"
+  ]
+ },
+ "tick4": {
+  "t": 0.32,
+  "from": [
+   "clock"
+  ]
+ },
+ "creak0": {
+  "t": 0.88,
+  "from": [
+   "boards"
+  ]
+ },
+ "creak1": {
+  "t": 0.44,
+  "from": [
+   "cupboard"
+  ]
+ },
+ "creak2": {
+  "t": 0.51,
+  "from": [
+   "cupboard"
+  ]
+ },
+ "doorOpen": {
+  "t": 1.16,
+  "from": [
+   "hinge"
+  ]
+ },
+ "doorShut": {
+  "t": 1.91,
+  "from": [
+   "hinge"
+  ]
+ },
+ "doorSlow": {
+  "t": 4.6,
+  "from": [
+   "hinge"
+  ]
+ },
+ "latch": {
+  "t": 0.465,
+  "from": [
+   "handle"
+  ]
+ },
+ "thud": {
+  "t": 0.905,
+  "from": [
+   "doorshut"
+  ]
+ },
+ "rattle": {
+  "t": 0.565,
+  "from": [
+   "handle",
+   "doorshut"
+  ]
+ },
+ "slam": {
+  "t": 0.97,
+  "from": [
+   "slam",
+   "bang"
+  ]
+ },
+ "knock0": {
+  "t": 0.525,
+  "from": [
+   "knock"
+  ]
+ },
+ "knock1": {
+  "t": 0.175,
+  "from": [
+   "knock"
+  ]
+ },
+ "knocks": {
+  "t": 1.475,
+  "from": [
+   "bang"
+  ]
+ },
+ "asleepIn": {
+  "t": 1.48,
+  "from": [
+   "sleeper"
+  ]
+ },
+ "asleepOut": {
+  "t": 1.76,
+  "from": [
+   "sleeper"
+  ]
+ },
+ "otherOut": {
+  "t": 3.294,
+  "from": [
+   "breath"
+  ]
+ },
+ "otherIn": {
+  "t": 0.795,
+  "from": [
+   "breath"
+  ]
+ },
+ "gasp": {
+  "t": 0.367,
+  "from": [
+   "breath"
+  ]
+ },
+ "sigh": {
+  "t": 1.021,
+  "from": [
+   "breath"
+  ]
+ },
+ "scared": {
+  "t": 2.15,
+  "from": [
+   "scared"
+  ]
+ },
+ "covers0": {
+  "t": 0.661,
+  "from": [
+   "cloth"
+  ]
+ },
+ "covers1": {
+  "t": 0.477,
+  "from": [
+   "cloth3"
+  ]
+ },
+ "mattress": {
+  "t": 0.88,
+  "from": [
+   "boards"
+  ]
+ },
+ "room": {
+  "t": 14.0,
+  "from": [
+   "roomtone"
+  ]
+ },
+ "fridge": {
+  "t": 12.0,
+  "from": [
+   "fridge"
+  ]
+ },
+ "tear": {
+  "t": 4.5,
+  "from": [
+   "made"
+  ]
+ },
+ "hiss": {
+  "t": 4.5,
+  "from": [
+   "made"
+  ]
+ },
+ "hum0": {
+  "t": 3.452,
+  "from": [
+   "made",
+   "breath"
+  ]
+ },
+ "hum1": {
+  "t": 3.752,
+  "from": [
+   "made",
+   "breath"
+  ]
+ },
+ "hum2": {
+  "t": 4.652,
+  "from": [
+   "made",
+   "breath"
+  ]
+ },
+ "hum3": {
+  "t": 5.252,
+  "from": [
+   "made",
+   "breath"
+  ]
+ },
+ "sweep0": {
+  "t": 0.714,
+  "from": [
+   "bristles"
+  ]
+ },
+ "sweep1": {
+  "t": 0.798,
+  "from": [
+   "bristles"
+  ]
+ },
+ "sweep2": {
+  "t": 0.672,
+  "from": [
+   "bristles"
+  ]
+ },
+ "sweep3": {
+  "t": 0.756,
+  "from": [
+   "bristles"
+  ]
+ },
+ "ring": {
+  "t": 2.15,
+  "from": [
+   "bell"
+  ]
+ },
+ "lift": {
+  "t": 0.436,
+  "from": [
+   "clatter1"
+  ]
+ },
+ "drop": {
+  "t": 1.5,
+  "from": [
+   "clatter3",
+   "doorshut"
+  ]
+ },
+ "slide": {
+  "t": 1.868,
+  "from": [
+   "cloth",
+   "doorshut"
+  ]
+ },
+ "sob": {
+  "t": 1.036,
+  "from": [
+   "made",
+   "breath"
+  ]
+ },
+ "cry0": {
+  "t": 1.107,
+  "from": [
+   "made",
+   "breath"
+  ]
+ },
+ "cry1": {
+  "t": 1.428,
+  "from": [
+   "made",
+   "breath"
+  ]
+ },
+ "weep0": {
+  "t": 1.48,
+  "from": [
+   "made",
+   "breath"
+  ]
+ },
+ "weep1": {
+  "t": 1.556,
+  "from": [
+   "made",
+   "breath"
+  ]
+ },
+ "taps": {
+  "t": 4.2,
+  "from": [
+   "filling",
+   "water"
+  ]
+ },
+ "rings": {
+  "t": 0.691,
+  "from": [
+   "chain",
+   "cloth"
+  ]
+ },
+ "peel": {
+  "t": 1.168,
+  "from": [
+   "paper2",
+   "paper4"
+  ]
+ },
+ "wind": {
+  "t": 3.9,
+  "from": [
+   "gale"
+  ]
+ },
+ "birds": {
+  "t": 4.1,
+  "from": [
+   "birds"
+  ]
+ },
+ "dish0": {
+  "t": 0.794,
+  "from": [
+   "dish1"
+  ]
+ },
+ "dish1": {
+  "t": 0.612,
+  "from": [
+   "dish2"
+  ]
+ },
+ "dish2": {
+  "t": 0.729,
+  "from": [
+   "dish3"
+  ]
+ },
+ "toast": {
+  "t": 0.61,
+  "from": [
+   "spring",
+   "switch"
+  ]
+ },
+ "radio": {
+  "t": 11.28,
+  "from": [
+   "made"
+  ]
+ },
+ "torchOn": {
+  "t": 0.25,
+  "from": [
+   "switch"
+  ]
+ },
+ "scream": {
+  "t": 1.05,
+  "from": [
+   "made",
+   "shriek"
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "there-there",
+  "version": "1.0.0",
+  "private": true,
+  "description": "It's 3:07 and she's awake. A short first-person horror game for the browser.",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "npx --yes serve -l 8080 .",
+    "test": "node --test test/*.test.js"
+  }
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>There, There</title>
+<meta name="claude:search" content="There, There is a short first-person horror game played in the browser. You wake at 3:07 every night, listen to a baby monitor, walk down a dark hallway, settle a little girl and go back to bed. It looks like a dim, old-fashioned upstairs at night, seen partly through a grainy night-vision camera.">
+<meta name="description" content="It's 3:07 and she's awake. Go down the hall, settle her, and go back to bed. A short first-person horror game.">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23060908'/><rect x='13' y='3' width='6' height='26' fill='%23cfe6da' opacity='.85'/><path d='M4 9h24M4 16h24M4 23h24' stroke='%23060908' stroke-width='2'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view" aria-label="The upstairs of a house at night"></canvas>
+
+<div id="hud" aria-hidden="true">
+  <i id="dot"></i><i id="ring"></i><p id="what"></p>
+  <ul id="prompts"></ul>
+</div>
+<p id="cap" role="status" aria-live="polite"></p>
+<p id="card"></p>
+
+<div id="touch">
+  <i id="stick"><b></b></i>
+  <button id="t-eyes">Eyes</button><button id="t-mon">Monitor</button><button id="t-use">Use</button><button id="t-pause" aria-label="Pause">II</button>
+</div>
+
+<main id="title" class="on">
+  <p class="osd"><span>CAM 1</span><span id="live">LIVE</span></p>
+  <div class="foot">
+    <h1>There, There</h1>
+    <p id="line">It’s 3:07 and she’s awake. Go down the hall, settle her, and go back to bed.</p>
+    <div class="row"><button id="go" class="key" disabled>Get up</button><button id="again" class="plain" hidden>Start from the first night</button><button id="opts" class="plain">Options</button></div>
+    <small id="note">Wear headphones, and turn the lights off. Contains jump scares, darkness and a child who can’t sleep. No gore, and nothing here can hurt you.</small>
+  </div>
+  <p class="osd low"><span id="clock">03:07:22</span><span id="load">Loading</span></p>
+</main>
+
+<section id="credits" aria-label="Credits">
+  <div>
+    <h2>There, There</h2>
+    <p>A dills122 game.</p>
+    <p>The house, the people and the pictures were made with MakeHuman and Blender, and a lot of code. The voices are Kokoro. The noises are real ones, recorded by people who gave them away. The game runs on Babylon.js.</p>
+    <p>Thank you for playing.</p>
+    <p class="last">You can go now.</p>
+  </div>
+</section>
+
+<section id="pause" aria-label="Paused">
+  <div>
+    <h2>Paused</h2>
+    <dl id="keys"><dt>Walk</dt><dd>W A S D</dd><dt>Look</dt><dd>Mouse or arrow keys</dd><dt>Use</dt><dd>Click or E. Some things you hold.</dd><dt>Look closer</dt><dd>Right mouse or Shift</dd><dt>Monitor</dt><dd>Q</dd><dt>Close your eyes</dt><dd>Hold Space</dd></dl>
+    <fieldset>
+      <label>Volume <input type="range" id="o-volume" min="0" max="1" step=".05" data-opt="volume"></label>
+      <label>Brightness <input type="range" id="o-bright" min=".6" max="1.8" step=".05" data-opt="bright"></label>
+      <label>Look speed <input type="range" id="o-look" min=".2" max="3" step=".1" data-opt="look"></label>
+      <label><input type="checkbox" id="o-captions" data-opt="captions"> Captions</label>
+      <label><input type="checkbox" id="o-soft" data-opt="soft"> Softer scares, no flashing</label>
+      <label><input type="checkbox" id="o-sway" data-opt="sway"> Camera sway</label>
+      <label><input type="checkbox" id="o-toggleEyes" data-opt="toggleEyes"> Press once to close your eyes, instead of holding</label>
+    </fieldset>
+    <div class="row"><button id="back" class="key">Carry on</button><button id="quit" class="plain">Leave the house</button></div>
+  </div>
+</section>
+
+<script src="lib/babylon.js"></script>
+<script src="js/get.js"></script>
+<script src="js/lines.js"></script>
+<script src="js/nights.js"></script>
+<script src="js/state.js"></script>
+<script src="js/space.js"></script>
+<script src="js/world.js"></script>
+<script src="js/figures.js"></script>
+<script src="js/monitor.js"></script>
+<script src="js/film.js"></script>
+<script src="js/player.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/windows.js"></script>
+<script src="js/props.js"></script>
+<script src="js/extras.js"></script>
+<script src="js/director.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

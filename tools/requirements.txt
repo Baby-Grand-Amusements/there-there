@@ -1,0 +1,8 @@
+# Python 3.13. Only needed to remake the art and sound, not to play.
+bpy==5.3.1
+kokoro-onnx
+numpy
+scipy
+soundfile
+pyworld
+setuptools<81

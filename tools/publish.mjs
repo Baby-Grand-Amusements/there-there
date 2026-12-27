@@ -1,0 +1,11 @@
+/* Folds the game into a few files for a private page: node tools/publish.mjs  ->  build/ */
+import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
+process.chdir(path.join(path.dirname(fileURLToPath(import.meta.url)), '..')); fs.rmSync('build', { recursive: true, force: true });
+const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(`${d}/${e.name}`) : [`${d}/${e.name}`]), copy = f => { fs.mkdirSync(path.dirname(`build/${f}`), { recursive: true }); fs.copyFileSync(f, `build/${f}`) };
+let html = fs.readFileSync('index.html', 'utf8'); const tags = [...html.matchAll(/<script[^>]*src="(js\/[^"]+)"[^>]*><\/script>\s*/g)], pack = {}, people = {}, b64 = f => fs.readFileSync(f).toString('base64');
+for (const f of [...walk('audio'), ...walk('assets/light'), 'assets/house.bin', 'assets/house.json']) pack[f] = b64(f); for (const f of ['assets/people.bin', 'assets/people.json']) people[f] = b64(f);          // the people come later, behind the title screen
+const shim = `const FETCH = window.fetch.bind(window), PACKS = {}, packed = n => PACKS[n] = PACKS[n] || FETCH(n).then(r => { if (!r.ok) throw new Error(n + ' ' + r.status); return r.json() }).catch(e => { delete PACKS[n]; throw e }), KIND = { json: 'application/json', webp: 'image/webp', mp3: 'audio/mpeg' };
+window.fetch = async (u, o) => { if (typeof u !== 'string' || !/^(audio|assets)\\//.test(u)) return FETCH(u, o); const p = await packed(u.startsWith('assets/people.') ? 'people.json' : 'pack.json'), d = p[u]; if (d === undefined) return FETCH(u, o); return new Response(Uint8Array.from(atob(d), c => c.charCodeAt(0)), { headers: { 'content-type': KIND[u.split('.').pop()] || 'application/octet-stream' } }) };\n`;
+fs.mkdirSync('build'); fs.writeFileSync('build/pack.json', JSON.stringify(pack)); fs.writeFileSync('build/people.json', JSON.stringify(people)); fs.writeFileSync('build/game.js', shim + tags.map(t => fs.readFileSync(t[1], 'utf8')).join('\n;\n')); tags.forEach((t, i) => { html = html.replace(t[0], i === tags.length - 1 ? '<script src="game.js"></script>\n' : '') });
+fs.writeFileSync('build/index.html', html); for (const f of ['style.css', 'lib/babylon.js', ...walk('assets/tex'), ...walk('fonts'), ...walk('licenses')]) copy(f);
+console.log(walk('build').map(f => f.slice(6)).join('\n'));
