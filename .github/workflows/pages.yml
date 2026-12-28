@@ -1,0 +1,36 @@
+# Tests the rules, then puts the game on GitHub Pages after every push to main.
+# Does nothing while the repository is private. Settings > Pages > Source must be "GitHub Actions".
+name: Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm test
+      - run: |
+          mkdir _site
+          cp -r index.html style.css js lib assets audio fonts licenses _site/
+          cp docs/images/cover.jpg _site/cover.jpg
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v5

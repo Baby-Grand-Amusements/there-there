@@ -6,6 +6,8 @@
 
 <p align="center">It's 3:07 and she's awake.<br>Go down the hall, settle her, and go back to bed.</p>
 
+<p align="center"><a href="https://dills122.github.io/there-there/"><b>Play it in your browser</b></a></p>
+
 A short first-person horror game about being woken up. It happens for ten nights, always at the same time. You listen to the baby monitor, walk down the hallway, settle a little girl, walk back, and close your eyes. It's the same hallway every time.
 
 It takes about twenty minutes, and remembers which night you're on. Wear headphones and turn the lights off. Nothing in the house can hurt you.
@@ -23,13 +25,15 @@ It takes about twenty minutes, and remembers which night you're on. Wear headpho
 
 ## Play
 
-You need a computer or phone with a browser. To run it yourself you also need [Node.js](https://nodejs.org) 22 or newer.
+**[Play online](https://dills122.github.io/there-there/)**, nothing to install. It's about a 30 MB download altogether, and starts after the first half. It's best on a computer, and works on a phone too.
+
+To run it yourself you need [Node.js](https://nodejs.org) 22 or newer.
 
 ```bash
 npm start
 ```
 
-Then open http://localhost:8080. There is no build step, but it does need a web server, because browsers won't load the house from a file you double-click. It's about a 30 MB download altogether, and starts after the first half.
+Then open http://localhost:8080. There is no build step, but it does need a web server, because browsers won't load the house from a file you double-click.
 
 | | Mouse and keyboard | Touch |
 | --- | --- | --- |

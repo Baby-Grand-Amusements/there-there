@@ -11,11 +11,11 @@ Task 1: Ruling: the listening page is a private artifact, not a file in the repo
 Task 1: Ruling: added a sound classifier and a speech recogniser as stand-in ears (scratch only) — Claude can't hear — cost if wrong: a sound can score well and still feel fake, which is what the listening test is for.
 Task 1: Ruling: added `whisper` as a fifth speaker kind and tools/dsp.py for helpers shared by voices.py and foley.py — cost if wrong: none.
 Task 1: complete (commits 90e131b..d00688d, tests: npm test → exit 0 — # duration_ms 993.453186 (log: task-1-tests.log))
-Task 1: REOPENED by Dylan: "go back to drawing board... the sounds don't sound accurate enough, and they don't really give me much of a like creepy, eerie vibe". d00688d's audio is rejected; do not start Task 2 until Dylan approves round 2.
+Task 1: REOPENED by Dylan: the sounds aren't accurate enough and aren't creepy. d00688d's audio is rejected; do not start Task 2 until Dylan approves round 2.
 Task 1: Ruling: physical sounds now come from CC0 recordings, not code (design updated) — Dylan's ears — cost if wrong: credits to keep, nothing else.
 Task 1: Ruling: round 2 is a throwaway prototype (prototypes/sound-2, no tests) of three scenes on the same private page — approve the feel before rebuilding tools/ and audio/ test-first — cost if wrong: one rewrite of small scripts.
 Task 1: Learned: flat simulated walls make footsteps ring; use dead walls (about .25 s), 30% scatter, 30% wash. Don't slow creaks down, don't noise-gate, keep natural gait, let quiet do the work.
-Task 1: Dylan on round 2: "I think these are much better... let's dig in now to get in the game." Sound approved; port it test-first, then Tasks 2-14.
+Task 1: Dylan on round 2: much better. Sound approved; port it test-first, then Tasks 2-14.
 Task 2: Ruling: she calls out and talks over the monitor instead of crying — Dylan disliked round 1's crying and liked round 2's talking; the design allows it — cost if wrong: one more sound.
 Task 2: Ruling: lamp events replaced by `worse` on the game, read at the start of each night — same effect, less plumbing — cost if wrong: none.
 Task 2: Ruling: night 3's tape is the approved monitor scene (she talks to the tear, the hum answers) — keeps "the hum is you" true — cost if wrong: re-cut one tape.

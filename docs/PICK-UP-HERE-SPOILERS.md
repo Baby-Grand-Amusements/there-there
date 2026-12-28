@@ -8,6 +8,7 @@ Read first: `docs/superpowers/specs/*-SPOILERS.md` (what happens each night, and
 - Play: `npm start`, or `node test/serve.mjs` and open the address. `?test` exposes `window.__game` and stops the clock.
 - Tests: `npm test`, then `node test/play.mjs`, which plays every night in a real browser. Add words to run only the checks whose names contain them, or `-word` to leave some out. The longest one, "one sitting", plays the whole game without a reload and takes a few minutes.
 - Private page: `node tools/publish.mjs`, then update the page with whatever changed in `build/`. `ROOT=$PWD/build` tests the packed copy.
+- Public page: `.github/workflows/pages.yml` puts `main` on https://dills122.github.io/there-there/ after every push, once the repo is public and Settings > Pages > Source is "GitHub Actions". While the repo is private it skips itself.
 - Screenshots and sound recordings of the running game: `tools/dev/shoot.mjs`, `tools/dev/record.mjs`.
 
 ## Making the assets again
