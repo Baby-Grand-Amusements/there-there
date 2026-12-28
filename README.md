@@ -38,7 +38,7 @@ Then open http://localhost:8080. There is no build step, but it does need a web 
 | Use, get up | Click or E. Hold it for doors, and for settling her. | The big button. Hold it for the same things. |
 | Close your eyes | Hold Space | Hold **Eyes** |
 | Raise the monitor | Q, or the mouse wheel | **Monitor** |
-| Look closer | Shift or the right mouse button | |
+| Look closer | Shift or the right mouse button | Tap twice on the right side |
 | Pause | Esc | **II**, top right |
 
 The options have captions, brightness, volume, look speed, camera sway, softer scares, and a way to close your eyes without holding a key.

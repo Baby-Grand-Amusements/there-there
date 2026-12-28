@@ -2,7 +2,7 @@
 (root => {
 const $ = id => document.getElementById(id), KEY = { up: ['E'], shut: ['Space'], walk: ['W', 'A', 'S', 'D'], monitor: ['Q'], wind: ['A', 'D'] };
 /* a phone has no keys: name its buttons instead. The big button already says “Get up” */
-const PAD = { shut: ['Eyes'], monitor: ['Monitor'] }, THUMB = { walk: ': drag on the left', wind: ': drag sideways, on the left' }, HELP = { Walk: 'Drag on the left side', Look: 'Drag on the right side', Use: 'The big button. Some things you hold.', Monitor: 'The Monitor button', 'Close your eyes': 'Hold the Eyes button' };
+const PAD = { shut: ['Eyes'], monitor: ['Monitor'] }, THUMB = { walk: ': drag on the left', wind: ': drag sideways, on the left' }, HELP = { Walk: 'Drag on the left side', Look: 'Drag on the right side', Use: 'The big button. Some things you hold.', 'Look closer': 'Tap twice on the right side', Monitor: 'The Monitor button', 'Close your eyes': 'Hold the Eyes button' };
 class UI {
   constructor() { this.raised = false; this.once = false; this.list = {}; this.ends = {}; this.now = this.busy = 0; this.capEnd = Infinity; this.captions = true; this.touch = matchMedia('(pointer: coarse)').matches; document.body.classList.toggle('touch', this.touch); if (this.touch) $('keys').replaceChildren(...Object.entries(HELP).flatMap(([a, b]) => [['dt', a], ['dd', b]].map(([t, textContent]) => Object.assign(document.createElement(t), { textContent })))) }
   /* everything here keeps the game's time, so nothing runs out behind the pause screen */

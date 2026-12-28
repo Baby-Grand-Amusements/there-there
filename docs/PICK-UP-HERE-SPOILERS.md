@@ -24,8 +24,3 @@ You need Python 3.13 and `tools/requirements.txt`. W is any scratch folder.
 
 ## Not tested
 Real graphics cards, real phones, and the balance of the sound in the game by human ears.
-
-## Left for later
-- "Start from the first night" doesn't ask before losing your place.
-- "Look closer" has no touch control.
-- Letting go early while settling her still says "There, there".
