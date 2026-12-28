@@ -24,6 +24,7 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 24
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg   # the tests listen to the sound files
       - run: npm test
       - run: |
           mkdir _site

@@ -47,7 +47,7 @@ Then open http://localhost:8080. There is no build step, but it does need a web 
 
 The options have captions, brightness, volume, look speed, camera sway, softer scares, and a way to close your eyes without holding a key.
 
-`npm test` checks the rules of all ten nights. `node test/play.mjs` plays every night in a real browser, the right way and the wrong way, and needs [Playwright](https://playwright.dev).
+`npm test` checks the rules of all ten nights, and the sound files too if you have ffmpeg. `node test/play.mjs` plays every night in a real browser, the right way and the wrong way, and needs [Playwright](https://playwright.dev).
 
 ## How it is made
 
