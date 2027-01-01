@@ -6,7 +6,7 @@
 
 <p align="center">It's 3:07 and she's awake.<br>Go down the hall, settle her, and go back to bed.</p>
 
-<p align="center"><a href="https://dills122.github.io/there-there/"><b>Play it in your browser</b></a></p>
+<p align="center"><a href="https://baby-grand-amusements.github.io/there-there/"><b>Play it in your browser</b></a></p>
 
 A short first-person horror game about being woken up. It happens for ten nights, always at the same time. You listen to the baby monitor, walk down the hallway, settle a little girl, walk back, and close your eyes. It's the same hallway every time.
 
@@ -25,7 +25,7 @@ It takes about twenty minutes, and remembers which night you're on. Wear headpho
 
 ## Play
 
-**[Play online](https://dills122.github.io/there-there/)**, nothing to install. It's about a 30 MB download altogether, and starts after the first half. It's best on a computer, and works on a phone too.
+**[Play online](https://baby-grand-amusements.github.io/there-there/)**, nothing to install. It's about a 30 MB download altogether, and starts after the first half. It's best on a computer, and works on a phone too.
 
 To run it yourself you need [Node.js](https://nodejs.org) 22 or newer.
 
